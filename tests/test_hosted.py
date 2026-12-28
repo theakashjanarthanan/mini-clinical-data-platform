@@ -1,10 +1,30 @@
 import sqlite3
+import sys
 from contextlib import closing
 
 import pytest
 from fastapi.testclient import TestClient
 
 from clarity import hosted
+from clarity.__main__ import main
+
+
+@pytest.mark.parametrize(
+    "flags", [[], ["--data", "dataset", "--operator"], ["--build-only"]]
+)
+def test_render_cli_without_csv(tmp_path, monkeypatch, flags):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setenv("RENDER", "true")
+    monkeypatch.setenv("PORT", "12345")
+    monkeypatch.setattr(sys, "argv", ["clarity", *flags])
+    starts = []
+    monkeypatch.setattr("uvicorn.run", lambda app, **kw: starts.append(kw))
+    main()
+    assert not (tmp_path / ".runtime").exists()
+    if "--build-only" in flags:
+        assert not starts
+    else:
+        assert starts == [{"host": "0.0.0.0", "port": 12345, "access_log": False}]
 
 
 def test_render_demo(monkeypatch):

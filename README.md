@@ -4,6 +4,8 @@ Clarity is a research tool for Dumroo Problem 3. It processes synthetic clinical
 
 ## Hosted demo on Render
 
+For an existing Render web service, set the build command to `python -m pip install -r requirements.txt` and the start command to `python -m clarity`. Use the repository root and branch `master`. On Render the CLI always selects the read-only demo, even if an older command specifies `--data dataset`. On a fresh local clone without CSVs, `python -m clarity` also opens the bundled demo. Explicit local imports still require the original input files.
+
 In Render, choose **New → Blueprint**, connect this repository on `master`, review `render.yaml` and deploy. The service uses the compiled UI and a read-only SQLite file. It needs no uploaded CSVs, disk or API keys. For an existing Python web service, use the build and start commands in `render.yaml`, set Python 3.13.5 and use `/healthz` for health checks.
 
 The **Demo data** badge identifies 120 fictional patients generated entirely from code. The preset returns 42 on this demo. The separate local workflow below reproduces the original challenge result of 66. All diagnostic pages are public in the demo. Never replace the demo file with a private snapshot.

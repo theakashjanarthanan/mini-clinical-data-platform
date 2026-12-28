@@ -51,8 +51,31 @@ def main():
     p.add_argument("--port", type=int, default=8000)
     args = p.parse_args()
     work = Path(".runtime")
-    work.mkdir(mode=0o700, exist_ok=True)
     store = work / "clinical.sqlite"
+    # Existing Render services can still have the old CSV import command.
+    # Never import or expose a private snapshot on the public demo service.
+    render = os.getenv("RENDER") == "true"
+    bundled_only = (
+        args.data is None
+        and not args.build_only
+        and not store.exists()
+        and Path("dataset/demo.sqlite").is_file()
+        and not any(Path("dataset").glob("*.csv"))
+    )
+    if render or bundled_only:
+        from .hosted import hosted_app
+
+        app = hosted_app()
+        print("Using the read-only synthetic demo in dataset/demo.sqlite", flush=True)
+        if not args.build_only:
+            uvicorn.run(
+                app,
+                host="0.0.0.0" if render else "127.0.0.1",
+                port=int(os.getenv("PORT", "10000")) if render else args.port,
+                access_log=False,
+            )
+        return
+    work.mkdir(mode=0o700, exist_ok=True)
     if args.data is None and (not store.exists() or args.build_only):
         args.data = Path("dataset")
         if not args.data.is_dir():
