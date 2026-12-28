@@ -1,0 +1,1446 @@
+{
+  "diagnoses": {
+    "444814009": "Viral sinusitis (disorder)",
+    "195662009": "Acute viral pharyngitis (disorder)",
+    "162864005": "Body mass index 30+ - obesity (finding)",
+    "10509002": "Acute bronchitis (disorder)",
+    "15777000": "Prediabetes",
+    "271737000": "Anemia (disorder)",
+    "59621000": "Hypertension",
+    "40055000": "Chronic sinusitis (disorder)",
+    "72892002": "Normal pregnancy",
+    "19169002": "Miscarriage in first trimester",
+    "55822004": "Hyperlipidemia",
+    "230690007": "Stroke",
+    "68496003": "Polyp of colon",
+    "64859006": "Osteoporosis (disorder)",
+    "53741008": "Coronary Heart Disease",
+    "26929004": "Alzheimer's disease (disorder)",
+    "49436004": "Atrial Fibrillation",
+    "43878008": "Streptococcal sore throat (disorder)",
+    "44054006": "Diabetes",
+    "22325002": "Abnormal gait (finding)",
+    "723857007": "Silent micro-hemorrhage of brain (disorder)",
+    "302870006": "Hypertriglyceridemia (disorder)",
+    "237602007": "Metabolic syndrome X (disorder)",
+    "126906006": "Neoplasm of prostate",
+    "44465007": "Sprain of ankle",
+    "239873007": "Osteoarthritis of knee",
+    "92691004": "Carcinoma in situ of prostate (disorder)",
+    "88805009": "Chronic congestive heart failure (disorder)",
+    "443165006": "Pathological fracture due to osteoporosis (disorder)",
+    "65966004": "Fracture of forearm",
+    "127013003": "Diabetic renal disease (disorder)",
+    "36971009": "Sinusitis (disorder)",
+    "713197008": "Recurrent rectal polyp",
+    "386806002": "Impaired cognition (finding)",
+    "74400008": "Appendicitis",
+    "428251008": "History of appendectomy",
+    "431855005": "Chronic kidney disease stage 1 (disorder)",
+    "75498004": "Acute bacterial sinusitis (disorder)",
+    "22298006": "Myocardial Infarction",
+    "399211009": "History of myocardial infarction (situation)",
+    "80394007": "Hyperglycemia (disorder)",
+    "55680006": "Drug overdose",
+    "410429000": "Cardiac Arrest",
+    "429007001": "History of cardiac arrest (situation)",
+    "62106007": "Concussion with no loss of consciousness",
+    "124171000119105": "Chronic intractable migraine without aura",
+    "82423001": "Chronic pain",
+    "65363002": "Otitis media",
+    "196416002": "Impacted molars",
+    "39848009": "Whiplash injury to neck",
+    "263102004": "Fracture subluxation of wrist",
+    "58150001": "Fracture of clavicle",
+    "233604007": "Pneumonia",
+    "249944006": "Monoparesis - arm (disorder)",
+    "16114001": "Fracture of ankle",
+    "309557009": "Numbness of face (finding)",
+    "70704007": "Sprain of wrist",
+    "201834006": "Localized  primary osteoarthritis of the hand",
+    "162573006": "Suspected lung cancer (situation)",
+    "254837009": "Malignant neoplasm of breast (disorder)",
+    "368581000119106": "Neuropathy due to type 2 diabetes mellitus (disorder)",
+    "128613002": "Seizure disorder",
+    "703151001": "History of single seizure (situation)",
+    "79586000": "Tubal pregnancy",
+    "449868002": "Smokes tobacco daily",
+    "254637007": "Non-small cell lung cancer (disorder)",
+    "424132000": "Non-small cell carcinoma of lung  TNM stage 1 (disorder)",
+    "284551006": "Laceration of foot",
+    "284549007": "Laceration of hand",
+    "239872002": "Osteoarthritis of hip",
+    "422034002": "Diabetic retinopathy associated with type II diabetes mellitus (disorder)",
+    "87433001": "Pulmonary emphysema (disorder)",
+    "283371005": "Laceration of forearm",
+    "7200002": "Alcoholism",
+    "370247008": "Facial laceration",
+    "359817006": "Closed fracture of hip",
+    "283385000": "Laceration of thigh",
+    "156073000": "Fetus with unknown complication",
+    "84757009": "Epilepsy",
+    "5602001": "Opioid abuse (disorder)",
+    "185086009": "Chronic obstructive bronchitis (disorder)",
+    "403190006": "First degree burn",
+    "47693006": "Rupture of appendix",
+    "33737001": "Fracture of rib",
+    "8011004": "Dysarthria (finding)",
+    "1551000119108": "Nonproliferative diabetic retinopathy due to type 2 diabetes mellitus (disorder)",
+    "403191005": "Second degree burn",
+    "314994000": "Metastasis from malignant tumor of prostate (disorder)",
+    "301011002": "Escherichia coli urinary tract infection",
+    "363406005": "Malignant tumor of colon",
+    "197927001": "Recurrent urinary tract infection",
+    "90560007": "Gout",
+    "109838007": "Overlapping malignant neoplasm of colon",
+    "198992004": "Antepartum eclampsia",
+    "83664006": "Idiopathic atrophic hypothyroidism",
+    "307731004": "Injury of tendon of the rotator cuff of shoulder",
+    "35999006": "Blighted ovum",
+    "62564004": "Concussion with loss of consciousness",
+    "398254007": "Preeclampsia",
+    "230265002": "Familial Alzheimer's disease of early onset (disorder)",
+    "232353008": "Perennial allergic rhinitis with seasonal variation",
+    "38822007": "Cystitis",
+    "262574004": "Bullet wound",
+    "446096008": "Perennial allergic rhinitis",
+    "90781000119102": "Microalbuminuria due to type 2 diabetes mellitus (disorder)",
+    "408512008": "Body mass index 40+ - severely obese (finding)",
+    "431856006": "Chronic kidney disease stage 2 (disorder)",
+    "27942005": "Shock (disorder)",
+    "97331000119101": "Macular edema and retinopathy due to type 2 diabetes mellitus (disorder)",
+    "444448004": "Injury of medial collateral ligament of knee",
+    "6072007": "Bleeding from anus",
+    "236077008": "Protracted diarrhea",
+    "110030002": "Concussion injury of brain",
+    "95417003": "Primary fibromyalgia syndrome",
+    "367498001": "Seasonal allergic rhinitis",
+    "1501000119109": "Proliferative diabetic retinopathy due to type II diabetes mellitus (disorder)",
+    "93761005": "Primary malignant neoplasm of colon",
+    "24079001": "Atopic dermatitis",
+    "275272006": "Brain damage - traumatic",
+    "444470001": "Injury of anterior cruciate ligament",
+    "370143000": "Major depression disorder",
+    "69896004": "Rheumatoid arthritis",
+    "30832001": "Rupture of patellar tendon",
+    "254632001": "Small cell carcinoma of lung (disorder)",
+    "67811000119102": "Primary small cell malignant neoplasm of lung  TNM stage 1 (disorder)",
+    "239720000": "Tear of meniscus of knee",
+    "233678006": "Childhood asthma",
+    "192127007": "Child attention deficit disorder",
+    "241929008": "Acute allergic reaction",
+    "94260004": "Secondary malignant neoplasm of colon",
+    "65275009": "Acute Cholecystitis",
+    "235919008": "Cholelithiasis",
+    "40275004": "Contact dermatitis",
+    "1734006": "Fracture of the vertebral column with spinal cord injury",
+    "698754002": "Chronic paralysis due to lesion of spinal cord",
+    "403192003": "Third degree burn",
+    "15724005": "Fracture of vertebral column without spinal cord injury",
+    "429280009": "History of amputation of foot (situation)",
+    "195967001": "Asthma",
+    "127295002": "Traumatic brain injury (disorder)",
+    "47505003": "Posttraumatic stress disorder",
+    "161622006": "History of lower limb amputation (situation)",
+    "200936003": "Lupus erythematosus",
+    "225444004": "At risk for suicide (finding)",
+    "60951000119105": "Blindness due to type 2 diabetes mellitus (disorder)",
+    "707577004": "Female Infertility",
+    "190905008": "Cystic Fibrosis",
+    "427089005": "Diabetes from Cystic Fibrosis",
+    "11218009": "Infection caused by Pseudomonas aeruginosa",
+    "65710008": "Acute respiratory failure (disorder)",
+    "433144002": "Chronic kidney disease stage 3 (disorder)",
+    "157141000119108": "Proteinuria due to type 2 diabetes mellitus (disorder)"
+  },
+  "labs": {
+    "72514-3": [
+      "Pain severity - 0-10 verbal numeric rating [Score] - Reported",
+      "{score}",
+      "numeric"
+    ],
+    "8462-4": [
+      "Diastolic Blood Pressure",
+      "mm[Hg]",
+      "numeric"
+    ],
+    "8480-6": [
+      "Systolic Blood Pressure",
+      "mm[Hg]",
+      "numeric"
+    ],
+    "29463-7": [
+      "Body Weight",
+      "kg",
+      "numeric"
+    ],
+    "8302-2": [
+      "Body Height",
+      "cm",
+      "numeric"
+    ],
+    "8867-4": [
+      "Heart rate",
+      "/min",
+      "numeric"
+    ],
+    "9279-1": [
+      "Respiratory rate",
+      "/min",
+      "numeric"
+    ],
+    "72166-2": [
+      "Tobacco smoking status NHIS",
+      "",
+      "text"
+    ],
+    "39156-5": [
+      "Body Mass Index",
+      "kg/m2",
+      "numeric"
+    ],
+    "2339-0": [
+      "Glucose",
+      "mg/dL",
+      "numeric"
+    ],
+    "6299-2": [
+      "Urea Nitrogen",
+      "mg/dL",
+      "numeric"
+    ],
+    "38483-4": [
+      "Creatinine",
+      "mg/dL",
+      "numeric"
+    ],
+    "49765-1": [
+      "Calcium",
+      "mg/dL",
+      "numeric"
+    ],
+    "2947-0": [
+      "Sodium",
+      "mmol/L",
+      "numeric"
+    ],
+    "6298-4": [
+      "Potassium",
+      "mmol/L",
+      "numeric"
+    ],
+    "2069-3": [
+      "Chloride",
+      "mmol/L",
+      "numeric"
+    ],
+    "20565-8": [
+      "Carbon Dioxide",
+      "mmol/L",
+      "numeric"
+    ],
+    "2093-3": [
+      "Total Cholesterol",
+      "mg/dL",
+      "numeric"
+    ],
+    "2571-8": [
+      "Triglycerides",
+      "mg/dL",
+      "numeric"
+    ],
+    "18262-6": [
+      "Low Density Lipoprotein Cholesterol",
+      "mg/dL",
+      "numeric"
+    ],
+    "2085-9": [
+      "High Density Lipoprotein Cholesterol",
+      "mg/dL",
+      "numeric"
+    ],
+    "4548-4": [
+      "Hemoglobin A1c/Hemoglobin.total in Blood",
+      "%",
+      "numeric"
+    ],
+    "QALY": [
+      "QALY",
+      "a",
+      "numeric"
+    ],
+    "DALY": [
+      "DALY",
+      "a",
+      "numeric"
+    ],
+    "QOLS": [
+      "QOLS",
+      "{score}",
+      "numeric"
+    ],
+    "74006-8": [
+      "Weight difference [Mass difference] --pre dialysis - post dialysis",
+      "kg",
+      "numeric"
+    ],
+    "14959-1": [
+      "Microalbumin Creatinine Ratio",
+      "mg/g",
+      "numeric"
+    ],
+    "33914-3": [
+      "Estimated Glomerular Filtration Rate",
+      "mL/min/{1.73_m2}",
+      "numeric"
+    ],
+    "2885-2": [
+      "Protein [Mass/volume] in Serum or Plasma",
+      "g/dL",
+      "numeric"
+    ],
+    "1751-7": [
+      "Albumin [Mass/volume] in Serum or Plasma",
+      "g/dL",
+      "numeric"
+    ],
+    "1975-2": [
+      "Bilirubin.total [Mass/volume] in Serum or Plasma",
+      "mg/dL",
+      "numeric"
+    ],
+    "6768-6": [
+      "Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma",
+      "U/L",
+      "numeric"
+    ],
+    "1742-6": [
+      "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+      "U/L",
+      "numeric"
+    ],
+    "1920-8": [
+      "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+      "U/L",
+      "numeric"
+    ],
+    "10834-0": [
+      "Globulin [Mass/volume] in Serum by calculation",
+      "g/L",
+      "numeric"
+    ],
+    "718-7": [
+      "Hemoglobin [Mass/volume] in Blood",
+      "g/dL",
+      "numeric"
+    ],
+    "787-2": [
+      "MCV [Entitic volume] by Automated count",
+      "fL",
+      "numeric"
+    ],
+    "785-6": [
+      "MCH [Entitic mass] by Automated count",
+      "pg",
+      "numeric"
+    ],
+    "786-4": [
+      "MCHC [Mass/volume] by Automated count",
+      "g/dL",
+      "numeric"
+    ],
+    "777-3": [
+      "Platelets [#/volume] in Blood by Automated count",
+      "10*3/uL",
+      "numeric"
+    ],
+    "6690-2": [
+      "Leukocytes [#/volume] in Blood by Automated count",
+      "10*3/uL",
+      "numeric"
+    ],
+    "789-8": [
+      "Erythrocytes [#/volume] in Blood by Automated count",
+      "10*6/uL",
+      "numeric"
+    ],
+    "4544-3": [
+      "Hematocrit [Volume Fraction] of Blood by Automated count",
+      "%",
+      "numeric"
+    ],
+    "32207-3": [
+      "Platelet distribution width [Entitic volume] in Blood by Automated count",
+      "fL",
+      "numeric"
+    ],
+    "32623-1": [
+      "Platelet mean volume [Entitic volume] in Blood by Automated count",
+      "fL",
+      "numeric"
+    ],
+    "21000-5": [
+      "Erythrocyte distribution width [Entitic volume] by Automated count",
+      "fL",
+      "numeric"
+    ],
+    "5767-9": [
+      "Appearance of Urine",
+      "",
+      "text"
+    ],
+    "32167-9": [
+      "Clarity of Urine",
+      "",
+      "text"
+    ],
+    "5778-6": [
+      "Color of Urine",
+      "",
+      "text"
+    ],
+    "5792-7": [
+      "Glucose [Mass/volume] in Urine by Test strip",
+      "mg/dL",
+      "numeric"
+    ],
+    "25428-4": [
+      "Glucose [Presence] in Urine by Test strip",
+      "",
+      "text"
+    ],
+    "20505-4": [
+      "Bilirubin.total [Mass/volume] in Urine by Test strip",
+      "mg/dL",
+      "numeric"
+    ],
+    "5770-3": [
+      "Bilirubin.total [Presence] in Urine by Test strip",
+      "",
+      "text"
+    ],
+    "5797-6": [
+      "Ketones [Mass/volume] in Urine by Test strip",
+      "mg/dL",
+      "numeric"
+    ],
+    "2514-8": [
+      "Ketones [Presence] in Urine by Test strip",
+      "",
+      "text"
+    ],
+    "5811-5": [
+      "Specific gravity of Urine by Test strip",
+      "{nominal}",
+      "numeric"
+    ],
+    "5803-2": [
+      "pH of Urine by Test strip",
+      "pH",
+      "numeric"
+    ],
+    "5804-0": [
+      "Protein [Mass/volume] in Urine by Test strip",
+      "mg/dL",
+      "numeric"
+    ],
+    "20454-5": [
+      "Protein [Presence] in Urine by Test strip",
+      "",
+      "text"
+    ],
+    "5802-4": [
+      "Nitrite [Presence] in Urine by Test strip",
+      "",
+      "text"
+    ],
+    "5794-3": [
+      "Hemoglobin [Presence] in Urine by Test strip",
+      "",
+      "text"
+    ],
+    "5799-2": [
+      "Leukocyte esterase [Presence] in Urine by Test strip",
+      "",
+      "text"
+    ],
+    "8310-5": [
+      "Body temperature",
+      "Cel",
+      "numeric"
+    ],
+    "29303009": [
+      "Electrocardiographic procedure",
+      "",
+      "text"
+    ],
+    "59576-9": [
+      "Body mass index (BMI) [Percentile] Per age and gender",
+      "%",
+      "numeric"
+    ],
+    "19926-5": [
+      "FEV1/FVC",
+      "%",
+      "numeric"
+    ],
+    "75325-1": [
+      "Symptom",
+      "",
+      "text"
+    ],
+    "33762-6": [
+      "NT-proBNP",
+      "pg/mL",
+      "numeric"
+    ],
+    "788-0": [
+      "Erythrocyte distribution width [Ratio] by Automated count",
+      "%",
+      "numeric"
+    ],
+    "2345-7": [
+      "Glucose [Mass/volume] in Serum or Plasma",
+      "mg/dL",
+      "numeric"
+    ],
+    "3094-0": [
+      "Urea nitrogen [Mass/volume] in Serum or Plasma",
+      "mg/dL",
+      "numeric"
+    ],
+    "2160-0": [
+      "Creatinine [Mass/volume] in Serum or Plasma",
+      "mg/dL",
+      "numeric"
+    ],
+    "17861-6": [
+      "Calcium [Mass/volume] in Serum or Plasma",
+      "mg/dL",
+      "numeric"
+    ],
+    "2951-2": [
+      "Sodium [Moles/volume] in Serum or Plasma",
+      "mmol/L",
+      "numeric"
+    ],
+    "2823-3": [
+      "Potassium [Moles/volume] in Serum or Plasma",
+      "mmol/L",
+      "numeric"
+    ],
+    "2075-0": [
+      "Chloride [Moles/volume] in Serum or Plasma",
+      "mmol/L",
+      "numeric"
+    ],
+    "2028-9": [
+      "Carbon dioxide  total [Moles/volume] in Serum or Plasma",
+      "mmol/L",
+      "numeric"
+    ],
+    "19123-9": [
+      "Magnesium [Mass/volume] in Serum or Plasma",
+      "mg/dL",
+      "numeric"
+    ],
+    "89579-7": [
+      "Troponin I.cardiac [Mass/volume] in Serum or Plasma by High sensitivity method",
+      "pg/mL",
+      "numeric"
+    ],
+    "2276-4": [
+      "Ferritin [Mass/volume] in Serum or Plasma",
+      "ug/L",
+      "numeric"
+    ],
+    "2498-4": [
+      "Iron [Mass/volume] in Serum or Plasma",
+      "ug/dL",
+      "numeric"
+    ],
+    "2500-7": [
+      "Iron binding capacity [Mass/volume] in Serum or Plasma",
+      "ug/dL",
+      "numeric"
+    ],
+    "2502-3": [
+      "Iron saturation [Mass Fraction] in Serum or Plasma",
+      "%",
+      "numeric"
+    ],
+    "10230-1": [
+      "Left ventricular Ejection fraction",
+      "%",
+      "numeric"
+    ],
+    "72106-8": [
+      "Total score [MMSE]",
+      "{score}",
+      "numeric"
+    ],
+    "69453-9": [
+      "Cause of Death [US Standard Certificate of Death]",
+      "",
+      "text"
+    ],
+    "32465-7": [
+      "Physical findings of Prostate",
+      "",
+      "text"
+    ],
+    "2857-1": [
+      "Prostate specific Ag [Mass/volume] in Serum or Plasma",
+      "ng/mL",
+      "numeric"
+    ],
+    "2708-6": [
+      "Oxygen saturation in Arterial blood",
+      "%",
+      "numeric"
+    ],
+    "38265-5": [
+      "DXA [T-score] Bone density",
+      "{T-score}",
+      "numeric"
+    ],
+    "77606-2": [
+      "Weight-for-length Per age and sex",
+      "%",
+      "numeric"
+    ],
+    "9843-4": [
+      "Head Occipital-frontal circumference",
+      "cm",
+      "numeric"
+    ],
+    "33756-8": [
+      "Polyp size greatest dimension by CAP cancer protocols",
+      "mm",
+      "numeric"
+    ],
+    "57905-2": [
+      "Hemoglobin.gastrointestinal [Presence] in Stool by Immunologic method",
+      "ng/mL",
+      "numeric"
+    ],
+    "88020-3": [
+      "Functional capacity NYHA",
+      "",
+      "text"
+    ],
+    "88021-1": [
+      "Objective assessment of cardiovascular disease NYHA",
+      "",
+      "text"
+    ],
+    "46288-7": [
+      "US Guidance for biopsy of Prostate",
+      "",
+      "text"
+    ],
+    "20570-8": [
+      "Hematocrit [Volume Fraction] of Blood",
+      "%",
+      "numeric"
+    ],
+    "76690-7": [
+      "Sexual orientation",
+      "",
+      "text"
+    ],
+    "55277-8": [
+      "HIV status",
+      "",
+      "text"
+    ],
+    "28245-9": [
+      "Abuse Status [OMAHA]",
+      "",
+      "text"
+    ],
+    "71802-3": [
+      "Housing status",
+      "",
+      "text"
+    ],
+    "63513-6": [
+      "Are you covered by health insurance or some other kind of health care plan [PhenX]",
+      "",
+      "text"
+    ],
+    "46240-8": [
+      "History of Hospitalizations+Outpatient visits",
+      "{count}",
+      "numeric"
+    ],
+    "88040-1": [
+      "Response to cancer treatment",
+      "",
+      "text"
+    ],
+    "75443-2": [
+      "Mental health Outpatient Note",
+      "{nominal}",
+      "numeric"
+    ],
+    "84215-3": [
+      "Mental health Telehealth Note",
+      "{nominal}",
+      "numeric"
+    ],
+    "6206-7": [
+      "Peanut IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6273-7": [
+      "Walnut IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6082-2": [
+      "Codfish IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6246-3": [
+      "Shrimp IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6276-0": [
+      "Wheat IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6106-9": [
+      "Egg white IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6248-9": [
+      "Soybean IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "7258-7": [
+      "Cow milk IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6189-5": [
+      "White oak IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6085-5": [
+      "Common Ragweed IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6833-8": [
+      "Cat dander IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6095-4": [
+      "American house dust mite IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6075-6": [
+      "Cladosporium herbarum IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6844-5": [
+      "Honey bee IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "6158-0": [
+      "Latex IgE Ab in Serum",
+      "kU/L",
+      "numeric"
+    ],
+    "21908-9": [
+      "Stage group.clinical Cancer",
+      "",
+      "text"
+    ],
+    "21907-1": [
+      "Distant metastases.clinical [Class] Cancer",
+      "",
+      "text"
+    ],
+    "33728-7": [
+      "Size.maximum dimension in Tumor",
+      "cm",
+      "numeric"
+    ],
+    "21905-5": [
+      "Primary tumor.clinical [Class] Cancer",
+      "",
+      "text"
+    ],
+    "21906-3": [
+      "Regional lymph nodes.clinical [Class] Cancer",
+      "",
+      "text"
+    ],
+    "85319-2": [
+      "HER2 [Presence] in Breast cancer specimen by Immune stain",
+      "",
+      "text"
+    ],
+    "85318-4": [
+      "HER2 [Presence] in Breast cancer specimen by FISH",
+      "",
+      "text"
+    ],
+    "85337-4": [
+      "Estrogen receptor Ag [Presence] in Breast cancer specimen by Immune stain",
+      "",
+      "text"
+    ],
+    "85339-0": [
+      "Progesterone receptor Ag [Presence] in Breast cancer specimen by Immune stain",
+      "",
+      "text"
+    ],
+    "59557-9": [
+      "Treatment status Cancer",
+      "",
+      "text"
+    ],
+    "44667-4": [
+      "Site of distant metastasis in Breast tumor",
+      "",
+      "text"
+    ],
+    "10480-2": [
+      "Estrogen+Progesterone receptor Ag [Presence] in Tissue by Immune stain",
+      "",
+      "text"
+    ],
+    "85352-3": [
+      "Lymph nodes with isolated tumor cells [#] in Cancer specimen by Light microscopy",
+      "{#}",
+      "numeric"
+    ],
+    "85343-2": [
+      "Lymph nodes with macrometastases [#] in Cancer specimen by Light microscopy",
+      "{#}",
+      "numeric"
+    ],
+    "85344-0": [
+      "Lymph nodes with micrometastases [#] in Cancer specimen by Light microscopy",
+      "{#}",
+      "numeric"
+    ],
+    "26464-8": [
+      "White Blood Cell (Elevated)",
+      "K/uL",
+      "numeric"
+    ],
+    "26453-1": [
+      "Red Blood Cell",
+      "10*6/uL",
+      "numeric"
+    ],
+    "30428-7": [
+      "MCV",
+      "fL",
+      "numeric"
+    ],
+    "30385-9": [
+      "RBC Distribution Width",
+      "%",
+      "numeric"
+    ],
+    "26515-7": [
+      "Platelet Count",
+      "K/uL",
+      "numeric"
+    ],
+    "42719-5": [
+      "Total Bilirubin (Elevated)",
+      "mg/dL",
+      "numeric"
+    ],
+    "33037-3": [
+      "Anion Gap",
+      "mmol/L",
+      "numeric"
+    ],
+    "80271-0": [
+      "Physical findings of Abdomen by Palpation",
+      "",
+      "text"
+    ],
+    "3024-7": [
+      "Thyroxine (T4) free [Mass/volume] in Serum or Plasma",
+      "ng/dl",
+      "numeric"
+    ],
+    "3016-3": [
+      "Thyrotropin [Units/volume] in Serum or Plasma",
+      "m[IU]/L",
+      "numeric"
+    ],
+    "417181009": [
+      "Estrogen+Progesterone receptor Ag [Presence] in Tissue by Immune stain",
+      "",
+      "text"
+    ],
+    "21924-6": [
+      "Tumor marker Cancer",
+      "",
+      "text"
+    ],
+    "71970-8": [
+      "PROMIS-10 Global Mental Health (GMH) score",
+      "units",
+      "numeric"
+    ],
+    "71972-4": [
+      "PROMIS-10 Global Physical Health (GPH) score",
+      "units",
+      "numeric"
+    ],
+    "66519-0": [
+      "Percentage area affected by eczema Head and Neck",
+      "%",
+      "numeric"
+    ],
+    "66529-9": [
+      "Percentage area affected by eczema Trunk",
+      "%",
+      "numeric"
+    ],
+    "66524-0": [
+      "Percentage area affected by eczema Upper extremitiy - bilateral",
+      "%",
+      "numeric"
+    ],
+    "66534-9": [
+      "Percentage area affected by eczema Lower extremitiy - bilateral",
+      "%",
+      "numeric"
+    ]
+  },
+  "drugs": {
+    "314076": [
+      "lisinopril"
+    ],
+    "106892": [
+      "insulin human isophane",
+      "insulin human"
+    ],
+    "310798": [
+      "hydrochlorothiazide"
+    ],
+    "308136": [
+      "amlodipine"
+    ],
+    "860975": [
+      "metformin"
+    ],
+    "205923": [
+      "epoetin alfa"
+    ],
+    "314231": [
+      "simvastatin"
+    ],
+    "705129": [
+      "nitroglycerin"
+    ],
+    "855332": [
+      "warfarin"
+    ],
+    "197604": [
+      "digoxin"
+    ],
+    "897718": [
+      "verapamil"
+    ],
+    "312961": [
+      "simvastatin"
+    ],
+    "197361": [
+      "amlodipine"
+    ],
+    "309362": [
+      "clopidogrel"
+    ],
+    "895994": [
+      "fluticasone propionate"
+    ],
+    "2123111": [
+      "albuterol"
+    ],
+    "1736854": [
+      "cisplatin"
+    ],
+    "583214": [
+      "paclitaxel"
+    ],
+    "896209": [
+      "fluticasone propionate",
+      "salmeterol"
+    ],
+    "313782": [
+      "acetaminophen"
+    ],
+    "313988": [
+      "furosemide"
+    ],
+    "1734340": [
+      "etoposide"
+    ],
+    "849574": [
+      "naproxen"
+    ],
+    "200033": [
+      "carvedilol"
+    ],
+    "562251": [
+      "amoxicillin",
+      "clavulanate"
+    ],
+    "310965": [
+      "ibuprofen"
+    ],
+    "314077": [
+      "lisinopril"
+    ],
+    "979492": [
+      "losartan"
+    ],
+    "1804799": [
+      "alteplase"
+    ],
+    "1043400": [
+      "acetaminophen",
+      "dextromethorphan",
+      "doxylamine"
+    ],
+    "1362805": [
+      "calcium carbonate",
+      "cholecalciferol",
+      "vitamin k"
+    ],
+    "904419": [
+      "alendronic acid"
+    ],
+    "1860480": [
+      "docetaxel"
+    ],
+    "752899": [
+      "leuprolide acetate"
+    ],
+    "1049221": [
+      "acetaminophen",
+      "oxycodone"
+    ],
+    "856987": [
+      "acetaminophen",
+      "hydrocodone"
+    ],
+    "1719286": [
+      "furosemide"
+    ],
+    "1860154": [
+      "oxycodone"
+    ],
+    "834102": [
+      "penicillin v"
+    ],
+    "1656354": [
+      "sacubitril",
+      "valsartan"
+    ],
+    "861467": [
+      "meperidine"
+    ],
+    "310436": [
+      "galantamine"
+    ],
+    "857005": [
+      "acetaminophen",
+      "hydrocodone"
+    ],
+    "2001499": [
+      "vitamin b12"
+    ],
+    "310325": [
+      "ferrous sulfate"
+    ],
+    "757594": [
+      "norethindrone"
+    ],
+    "833036": [
+      "captopril"
+    ],
+    "243670": [
+      "aspirin"
+    ],
+    "1803932": [
+      "leucovorin"
+    ],
+    "1736776": [
+      "oxaliplatin"
+    ],
+    "1000126": [
+      "medroxyprogesterone acetate"
+    ],
+    "748962": [
+      "norethindrone"
+    ],
+    "996740": [
+      "memantine"
+    ],
+    "389221": [
+      "etonogestrel"
+    ],
+    "978950": [
+      "estradiol valerate",
+      "dienogest"
+    ],
+    "198031": [
+      "nicotine"
+    ],
+    "748856": [
+      "drospirenone",
+      "ethinyl estradiol"
+    ],
+    "259255": [
+      "atorvastatin"
+    ],
+    "748879": [
+      "levonorgestrel",
+      "ethinyl estradiol"
+    ],
+    "749762": [
+      "levonorgestrel",
+      "ethinyl estradiol"
+    ],
+    "751905": [
+      "norgestimate",
+      "ethinyl estradiol"
+    ],
+    "831533": [
+      "norethindrone"
+    ],
+    "807283": [
+      "levonorgestrel"
+    ],
+    "1100184": [
+      "donepezil"
+    ],
+    "311989": [
+      "nitrofurantoin"
+    ],
+    "1094107": [
+      "phenazopyridine"
+    ],
+    "106258": [
+      "hydrocortisone"
+    ],
+    "308192": [
+      "amoxicillin"
+    ],
+    "1870230": [
+      "epinephrine"
+    ],
+    "198014": [
+      "naproxen"
+    ],
+    "235389": [
+      "mestranol",
+      "norethynodrel"
+    ],
+    "1367439": [
+      "etonogestrel",
+      "ethinyl estradiol"
+    ],
+    "865098": [
+      "insulin lispro"
+    ],
+    "1049630": [
+      "diphenhydramine"
+    ],
+    "1732186": [
+      "epirubicin"
+    ],
+    "997223": [
+      "donepezil"
+    ],
+    "1660014": [
+      "epinephrine"
+    ],
+    "1190795": [
+      "atropine sulfate"
+    ],
+    "1599803": [
+      "donepezil",
+      "memantine"
+    ],
+    "834357": [
+      "amiodarone"
+    ],
+    "308971": [
+      "carbamazepine"
+    ],
+    "197591": [
+      "diazepam"
+    ],
+    "897122": [
+      "liraglutide"
+    ],
+    "312938": [
+      "sertraline"
+    ],
+    "204892": [
+      "clonazepam"
+    ],
+    "966222": [
+      "levothyroxine"
+    ],
+    "1734919": [
+      "cyclophosphamide"
+    ],
+    "313185": [
+      "tacrine"
+    ],
+    "197319": [
+      "allopurinol"
+    ],
+    "1534809": [
+      "ethinyl estradiol",
+      "norelgestromin"
+    ],
+    "477045": [
+      "chlorpheniramine maleate"
+    ],
+    "834061": [
+      "penicillin v"
+    ],
+    "309097": [
+      "cefuroxime"
+    ],
+    "856980": [
+      "acetaminophen",
+      "hydrocodone"
+    ],
+    "1790099": [
+      "doxorubicin"
+    ],
+    "1856546": [
+      "levonorgestrel"
+    ],
+    "313820": [
+      "acetaminophen"
+    ],
+    "310385": [
+      "fluoxetine"
+    ],
+    "749882": [
+      "norethindrone",
+      "mestranol"
+    ],
+    "483438": [
+      "pregabalin"
+    ],
+    "665078": [
+      "loratadine"
+    ],
+    "198240": [
+      "tamoxifen"
+    ],
+    "749785": [
+      "norgestimate",
+      "ethinyl estradiol"
+    ],
+    "1605257": [
+      "levonorgestrel"
+    ],
+    "596926": [
+      "duloxetine"
+    ],
+    "997488": [
+      "fexofenadine"
+    ],
+    "197378": [
+      "astemizole"
+    ],
+    "833135": [
+      "milnacipran"
+    ],
+    "1740467": [
+      "ondansetron"
+    ],
+    "241834": [
+      "cyclosporine"
+    ],
+    "311995": [
+      "nitrofurantoin"
+    ],
+    "197541": [
+      "colchicine"
+    ],
+    "198405": [
+      "ibuprofen"
+    ],
+    "312617": [
+      "prednisone"
+    ],
+    "1946840": [
+      "abemaciclib"
+    ],
+    "312615": [
+      "prednisone"
+    ],
+    "1659263": [
+      "heparin"
+    ],
+    "313002": [
+      "sodium chloride"
+    ],
+    "1732136": [
+      "morphine"
+    ],
+    "1659149": [
+      "piperacillin",
+      "tazobactam"
+    ],
+    "1808217": [
+      "propofol"
+    ],
+    "1234995": [
+      "rocuronium bromide"
+    ],
+    "311700": [
+      "midazolam"
+    ],
+    "2119714": [
+      "hyaluronidase-oysk",
+      "trastuzumab"
+    ],
+    "1114085": [
+      "zoledronic acid"
+    ],
+    "542347": [
+      "isoflurane"
+    ],
+    "141918": [
+      "terfenadine"
+    ],
+    "997501": [
+      "fexofenadine"
+    ],
+    "1359133": [
+      "norethindrone acetate",
+      "ethinyl estradiol",
+      "ferrous fumarate"
+    ],
+    "1049635": [
+      "acetaminophen",
+      "oxycodone"
+    ],
+    "1363309": [
+      "chlorpheniramine maleate"
+    ],
+    "311372": [
+      "loratadine"
+    ],
+    "1650142": [
+      "doxycycline"
+    ],
+    "105585": [
+      "methotrexate"
+    ],
+    "105078": [
+      "penicillin g"
+    ],
+    "1366343": [
+      "levonorgestrel"
+    ],
+    "309043": [
+      "cefaclor"
+    ],
+    "727762": [
+      "fulvestrant"
+    ],
+    "1729584": [
+      "remifentanil"
+    ],
+    "308182": [
+      "amoxicillin"
+    ],
+    "789980": [
+      "ampicillin"
+    ],
+    "1873983": [
+      "ribociclib"
+    ],
+    "310261": [
+      "exemestane"
+    ],
+    "1601380": [
+      "palbociclib"
+    ],
+    "200064": [
+      "letrozole"
+    ],
+    "1014678": [
+      "cetirizine"
+    ],
+    "1723208": [
+      "alfentanil"
+    ],
+    "1652673": [
+      "doxycycline"
+    ],
+    "1809104": [
+      "sufentanil"
+    ],
+    "608139": [
+      "atomoxetine"
+    ],
+    "1091392": [
+      "methylphenidate"
+    ],
+    "562366": [
+      "desflurane"
+    ],
+    "309045": [
+      "cefaclor"
+    ],
+    "205532": [
+      "dornase alfa"
+    ],
+    "198767": [
+      "pancreatin"
+    ],
+    "1665227": [
+      "ciprofloxacin"
+    ],
+    "309845": [
+      "diazepam"
+    ],
+    "1373463": [
+      "canagliflozin"
+    ],
+    "1014676": [
+      "cetirizine"
+    ],
+    "1735006": [
+      "fentanyl"
+    ],
+    "1940648": [
+      "neratinib"
+    ]
+  }
+}
