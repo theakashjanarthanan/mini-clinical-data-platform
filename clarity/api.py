@@ -14,13 +14,14 @@ from .privacy import unsafe_json, valid_count
 from .query import CATALOG, CHALLENGE, DRUGS, LABS, Query, release
 
 
-def create_app(store, operator=False):
+def create_app(store, operator=False, *, demo=False, public_host=None):
     app = FastAPI(
         redirect_slashes=False, docs_url=None, redoc_url=None, openapi_url=None
     )
-    app.add_middleware(
-        TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost", "testserver"]
-    )
+    hosts = ["127.0.0.1", "localhost", "testserver"]
+    if public_host:
+        hosts.append(public_host)
+    app.add_middleware(TrustedHostMiddleware, allowed_hosts=hosts)
 
     def connect():
         return closing(sqlite3.connect(store.resolve().as_uri() + "?mode=ro", uri=True))
@@ -29,7 +30,9 @@ def create_app(store, operator=False):
     async def local(request: Request, call_next):
         if request.headers.get("origin") not in (
             None,
-            str(request.base_url).rstrip("/"),
+            f"https://{public_host}"
+            if public_host
+            else str(request.base_url).rstrip("/"),
         ):
             return JSONResponse({"error": "origin_denied"}, 403)
         try:
@@ -64,6 +67,12 @@ def create_app(store, operator=False):
     async def invalid(request, exc):
         return JSONResponse({"error": "invalid_filters"}, 422)
 
+    @app.get("/healthz")
+    def health():
+        with connect() as db:
+            db.execute("SELECT 1 FROM summary").fetchone()
+        return {"status": "ok"}
+
     @app.get("/api/config")
     def config():
         with connect() as db:
@@ -74,6 +83,7 @@ def create_app(store, operator=False):
             "drugs": DRUGS,
             "preset": CHALLENGE,
             "operator": operator,
+            **({"demo": True} if demo else {}),
             "shifted": summary["shifted"],
         }
 

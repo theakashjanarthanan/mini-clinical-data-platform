@@ -4,6 +4,7 @@ export type Config = {
   labs: Record<string, [string, string]>;
   drugs: string[];
   operator: boolean;
+  demo?: boolean;
   shifted: boolean;
   preset: {
     diagnosis: string;

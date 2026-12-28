@@ -6,6 +6,7 @@
 .conditions
 .runtime/
 *.sqlite*
+!/dataset/demo.sqlite
 *.key
 __pycache__/
 .pytest_cache/

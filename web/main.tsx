@@ -377,6 +377,7 @@ function App() {
           </span>
           {pages.find((p) => p.path === pathname)?.title}
           <div className="grow" />
+          {c.demo && <span className="tag shrink-0">Demo data</span>}
           <Tip text={dark ? "Switch to light theme" : "Switch to dark theme"}>
             <button
               aria-label="Toggle theme"

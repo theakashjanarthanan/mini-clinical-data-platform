@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: clarity-clinical-demo
+    runtime: python
+    plan: free
+    branch: master
+    buildCommand: python -m pip install -r requirements.txt
+    startCommand: python -m uvicorn clarity.hosted:hosted_app --factory --host 0.0.0.0 --port $PORT --no-access-log
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.5"

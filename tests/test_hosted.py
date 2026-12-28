@@ -1,0 +1,46 @@
+import sqlite3
+from contextlib import closing
+
+import pytest
+from fastapi.testclient import TestClient
+
+from clarity import hosted
+
+
+def test_render_demo(monkeypatch):
+    monkeypatch.setenv("RENDER_EXTERNAL_HOSTNAME", "example.onrender.com")
+    origin = "https://example.onrender.com"
+    with TestClient(
+        hosted.hosted_app(), base_url="http://example.onrender.com"
+    ) as client:
+        assert client.get("/healthz").status_code == 200
+        assert client.get("/").status_code == 200
+        config = client.get("/api/config").json()
+        assert config["demo"] and config["operator"]
+        r = client.post("/api/count", json=config["preset"], headers={"Origin": origin})
+        assert r.json()["status"] == "released"
+        assert client.get("/api/quality").json()["patients"]["input"] == 120
+        assert client.get("/api/privacy").json()["scan"]["matches"] == 0
+        assert all(t["passed"] for t in client.post("/api/checks").json())
+        assert client.get("/dataset/demo.sqlite").status_code == 404
+        assert (
+            client.get("/api/config", headers={"Host": "other.example"}).status_code
+            == 400
+        )
+        assert (
+            client.post(
+                "/api/count",
+                json=config["preset"],
+                headers={"Origin": "https://other.example"},
+            ).status_code
+            == 403
+        )
+
+
+def test_hosted_refuses_unmarked_snapshot(tmp_path, monkeypatch):
+    db = tmp_path / "other.sqlite"
+    with closing(sqlite3.connect(db)) as conn:
+        conn.execute("CREATE TABLE summary(data TEXT)")
+    monkeypatch.setattr(hosted, "DEMO", db)
+    with pytest.raises(RuntimeError, match="generated demo"):
+        hosted.hosted_app()
