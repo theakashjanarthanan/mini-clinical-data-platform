@@ -1,6 +1,5 @@
 *.zip
 *.csv
-/dataset/*
 !/dataset/.gitkeep
 *.pdf
 .*ations
